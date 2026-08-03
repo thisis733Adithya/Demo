@@ -1,0 +1,126 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* Header */
+
+header{
+    height:70px;
+    background:#2c3e50;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 30px;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.profile img{
+    border-radius:50%;
+}
+
+/* Layout */
+
+.container{
+    display:flex;
+    height:calc(100vh - 70px);
+}
+
+/* Sidebar */
+
+aside{
+    width:220px;
+    background:#34495e;
+    color:white;
+    padding-top:20px;
+}
+
+aside ul{
+    list-style:none;
+}
+
+aside li{
+    padding:18px 25px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+aside li:hover{
+    background:#1abc9c;
+}
+
+/* Main */
+
+main{
+    flex:1;
+    padding:30px;
+}
+
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#666;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:28px;
+    font-weight:bold;
+    color:#2c3e50;
+}
+
+/* Table */
+
+.table-container{
+    margin-top:30px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,.1);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th,td{
+    padding:14px;
+    border-bottom:1px solid #ddd;
+    text-align:left;
+}
+
+th{
+    background:#2c3e50;
+    color:white;
+}
+
+tr:hover{
+    background:#f1f1f1;
+}
